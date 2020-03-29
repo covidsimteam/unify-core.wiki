@@ -28,7 +28,7 @@ Recently, we were joined by [Dr. Kiran Raj Pandey](http://hamshospital.com/docto
 
 We would like to call upon you and all organizations, businesses, and individuals who are in a position to provide us reliable data regarding Nepal’s health infrastructure, road traffic flow and human mobility. It is of critical importance that we as a nation track human movements and hospital infrastructure to be fully informed and prepared for what's coming ahead.
 
-Further details regarding the project can be found here.
+Further details regarding the project can be found [here](https://github.com/covidsimteam/unify-core/wiki/Project-Description).
 
 
 ## Contact Us:
