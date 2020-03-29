@@ -28,23 +28,8 @@ Recently, we were joined by [Dr. Kiran Raj Pandey](http://hamshospital.com/docto
 
 We would like to call upon you and all organizations, businesses, and individuals who are in a position to provide us reliable data regarding Nepal’s health infrastructure, road traffic flow and human mobility. It is of critical importance that we as a nation track human movements and hospital infrastructure to be fully informed and prepared for what's coming ahead.
 
-We would like to also highlight [CovidNepal.org](https://covidnepal.org/), another independent and noteworthy effort for this cause, that will be of help especially in aggregating hospital related data. Please contribute reliable data to it and/or promote it to hospitals and organizations in possession of relevant data.
+Further details regarding the project can be found here.
 
-Here are some topics and examples regarding how data aggregation, especially from telecommunication service providers, can help:
-
-### Crowd Densities Analysis
-
-- Finding out lots of phone GPS and cell phone tower pings near a large vegetable market every evening would be a sure sign that we need to decentralize grocery supply.
-
-- Finding out that the crowd densities change more during the day than at night will further substantiate our findings based on data from a leading Nepali ISP that not enough people have been staying at home during the day
-
-### Human Movements
-
-- Finding out how many cell phones previously pinging Kathmandu's cell towers are now pinging towers elsewhere will give us an approximation of how many people have left Kathmandu valley or how they are moving from and to different places in the last few weeks.
- 
-- GPS location reports, if possible to aggregate, will be even more precise and may provide us real-time data for the simulation.
-
-There are more possibilities than these regarding improving the models behind our simulation. Please let us know if you have further ideas or if you have already made efforts similar to ours.
 
 ## Contact Us:
 
