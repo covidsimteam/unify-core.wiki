@@ -2,7 +2,7 @@ Welcome to the unify-core wiki! Please help us keep this document alive and sync
 
 # Introduction
 
-We are a group of national and international experts and scientists in the area of public health research, quantum statistical modeling, artificial intelligence, big data analysis and semantification. Our current goal is to enhance our **powerful predictive models and simulation for the spread of COVID-19 in the Nepali population** given different scenarios and high level decisions, including the best and worst cases.
+We are a globally spread group of experts and researchers in the areas of public health, quantum statistical modeling, artificial intelligence, and big data analysis. Our current goal is to enhance our **powerful predictive models and simulation for the spread of COVID-19** in the Nepali population given different scenarios and administrative decisions, including the best and worst cases.
 
 Models and simulations based on our current approaches have many proven benefits including helping governments and relevant authorities make informed decisions. With large amounts of real world data and latest advancements in information technologies, we can discover previously unseen patterns and conclusions that cannot be attained through classical statistics and methods. We have a rare but highly prescient and state-of-the-art tool to potentially save many Nepali lives and livelihoods. 
 
